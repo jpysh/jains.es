@@ -5,7 +5,7 @@ stage: evergreen
 created: 2026-09-11
 tags: retail, commerce
 sources:
-  - primary | Jains | 2026-09-11 | AyurCalm Scheduler — MIT-licensed appointment scheduler | https://github.com/jpysh/ayurcalm-scheduler
+  - primary | Jains | 2026-09-11 | Ruta — AGPL-3.0 appointment scheduler | https://github.com/jpysh/ruta
 ---
 
 In the last year we designed, built and shipped nine products: a cross-border storefront, a homestay booking site, a job board, a word game, a consulting practice, a D2C olive oil brand, an enterprise software front end, a long-form editorial manifesto, and an open-source scheduler for wellness clinics.
@@ -54,7 +54,7 @@ Every one of these went live before it was finished, on a real domain, and then 
 
 ## The open-source one
 
-One of the nine is public: [AyurCalm Scheduler](https://github.com/jpysh/ayurcalm-scheduler), a self-hosted appointment and therapy scheduler for massage, therapy and Ayurveda centres. MIT-licensed, TypeScript, runs on a small clinic's own infrastructure.
+One of the nine is public: [Ruta](https://github.com/jpysh/ruta), a self-hosted appointment and therapy scheduler for massage, therapy and Ayurveda centres. AGPL-3.0, TypeScript, runs on a small clinic's own infrastructure.
 
 It exists because small wellness clinics were paying per-seat SaaS pricing to book a treatment room — a problem that is genuinely solved software, not a market opportunity. Publishing it costs us nothing and saves those clinics a recurring bill. Fork it, run it, no contact with us required.
 
